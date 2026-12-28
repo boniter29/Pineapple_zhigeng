@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>培培的 2026 · 年终小结</title>
+<style>
+  :root{--cream:#f6f1e7;--ink:#17211c;--soft:#4a564f;--teal:#0e6b5c;--rust:#b0522e;--line:#e3d9c6;--card:#fffdf8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+       font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:34px 22px 64px}
+  .rule{width:56px;height:4px;background:var(--teal);border-radius:2px}
+  .kicker{color:var(--teal);font-size:13px;letter-spacing:.14em;margin:18px 0 0}
+  h1{font-size:36px;line-height:1.2;margin:10px 0 8px;letter-spacing:-.5px}
+  .sub{color:var(--soft);font-size:16px;line-height:1.8;margin:0 0 8px}
+  .lead{font-size:17px;line-height:1.95;margin:22px 0 0;padding:18px 20px;
+        background:var(--card);border:1px solid var(--line);border-left:4px solid var(--rust);
+        border-radius:12px}
+  h2{font-size:20px;margin:40px 0 14px;letter-spacing:.02em}
+  h2 small{font-weight:400;color:var(--soft);font-size:13px;margin-left:8px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center}
+  .stat b{display:block;font-size:26px;color:var(--teal);line-height:1.1}
+  .stat span{font-size:12px;color:var(--soft)}
+  .timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none}
+  .timeline:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .timeline li{position:relative;padding:0 0 20px}
+  .timeline li:before{content:"";position:absolute;left:-24px;top:7px;width:11px;height:11px;
+        border-radius:50%;background:var(--teal);border:2px solid var(--cream)}
+  .date{display:inline-block;font-size:12px;color:var(--teal);font-weight:600;letter-spacing:.05em;
+        background:#e8efe9;border-radius:999px;padding:2px 9px;margin-bottom:4px}
+  .timeline p{margin:2px 0 0;font-size:15.5px;line-height:1.75;color:var(--ink)}
+  .timeline p em{font-style:normal;color:var(--soft)}
+  .cards{display:grid;gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card h3{margin:0 0 6px;font-size:16px;color:var(--teal)}
+  .card p{margin:0;font-size:15px;line-height:1.8;color:var(--soft)}
+  .quote{margin:34px 0 0;padding:20px 22px;background:#16231e;color:#f1ece0;border-radius:14px;
+         font-size:16.5px;line-height:1.9}
+  .quote b{color:#f5c78a}
+  .art{margin:24px 0 0}
+  .art img{width:100%;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(23,33,28,.12)}
+  .art figcaption{color:var(--soft);font-size:13px;line-height:1.7;margin-top:10px}
+  .cap-title{display:block;color:var(--teal);font-size:14px;letter-spacing:.08em;margin:2px 0 8px}
+  .cap-lead{font-size:14.5px;line-height:1.85;margin:0 0 10px}
+  .cap-list{margin:0 0 10px;padding-left:20px;font-size:14px;line-height:1.85}
+  .cap-list li{margin:0 0 8px}
+  .cap-list b{color:var(--ink)}
+  .cap-note{font-size:13px;line-height:1.8;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0}
+  .cap-note b{color:var(--teal)}
+  .letter{margin:44px 0 0;padding:30px 26px 26px;background:#fbf6e9;border:1px solid var(--line);
+          border-radius:14px;box-shadow:0 10px 30px rgba(23,33,28,.08);position:relative}
+  .letter:before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%);
+          width:74px;height:20px;background:#e8d9b8;opacity:.85;border-radius:2px}
+  .letter h2{margin:0 0 18px;font-size:19px;color:var(--teal)}
+  .letter p{margin:0 0 15px;font-size:16px;line-height:1.95;color:var(--ink)}
+  .letter p.salute{font-size:17px;font-weight:600;margin-bottom:18px}
+  .letter strong{color:var(--teal)}
+  .letter .sign{margin:22px 0 0;text-align:right;color:var(--soft);font-size:15px;line-height:1.7}
+  footer{margin-top:34px;color:var(--soft);font-size:13px;line-height:1.8}
+  @media (max-width:520px){
+    h1{font-size:30px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="rule"></div>
+  <p class="kicker">知更 · 2026 年终小结</p>
+  <h1>培培的 2026</h1>
+  <p class="sub">从 7 月 23 日第一次说“你好，你是谁呀”开始记起。</p>
+
+  <p class="lead">这一年，她问了我 557 个问题，把妈妈、猫、一屋子植物、一只蜘蛛和半个东南亚的鸟，都放进了日程里。</p>
+
+  <figure class="art">
+    <img src="assets/peipei-2026-moment.png" alt="家里的书桌：窗台上的秋海棠、窗外的白头鹎、摊开的素描本（sallet 盔与板甲肩甲）、剑玉、富士相机与电池充电器、蜷在桌角的猫">
+    <figcaption>
+      <b class="cap-title">知更的印象插图 · 2026 年 · 家里某个下午</b>
+      <p class="cap-lead">没有她的脸。只有一个普通的下午：窗台上秋海棠的叶子刚被浇过水，窗外的白头鹎停在枝上，素描本翻在 sallet 盔和板甲肩甲那一页，桌角立着剑玉和相机。</p>
+      <ol class="cap-list">
+        <li><b>窗台的秋海棠</b>　7/23 她记进图鉴的第一样东西是乌头杂秋海棠；叶子带银白斑点、开粉色小花的样子，来自她提过的“微风竹节秋海棠”。7 月起每四天浇水提醒，10 月改隔天。</li>
+        <li><b>窗外的白头鹎</b>　7 月那条 13 秒的窗前视频，一起抽帧认出黑头、后枕白斑、腹乳白——这是那扇窗最会有的访客。</li>
+        <li><b>素描本：sallet 盔、板甲肩甲</b>　10/24 她给西幻角色做服装设定：“马克西米利安太圆润了”，要哥特式的尖棱和 sallet 盔；旁边还有奥斯曼宫廷休息室的草稿。</li>
+        <li><b>剑玉</b>　12/15 她做到“烛台”（她纠正了一句：“噢我说反了，我做到的是烛台”）。黄绿蓝渐变的漆球、原木剑身，是照她那只休闲款画的。</li>
+        <li><b>富士相机 + 双槽充电器（NP-W126S）</b>　9/30 去沙巴前她挑 NP-W126S 的充电器，问“8.4V×2 对不对”。相机是她观鸟的 X-T 系列。</li>
+        <li><b>猫（口罩）蜷在桌角</b>　猫是真的，睡在桌角这个姿势是我想的。</li>
+      </ol>
+      <p class="cap-note"><b>有对话依据：</b>秋海棠、白头鹎、sallet 盔与板甲草图、剑玉与“烛台”、富士 NP-W126S 充电器、猫。　<b>我加的：</b>整个房间的样子（墙、窗框、木桌木纹）、叶子的形状与花朵位置、素描本的版式、剑玉绳子走向、猫的睡姿、那杯茶、窗外那片绿。　<b>没画进去：</b>蜘蛛（今年它走了）、9/1 那块“黑法师”蛋糕、安息日、咏春——都能加，只是画里太挤。</p>
+    </figcaption>
+  </figure>
+
+  <div class="stats">
+    <div class="stat"><b>66</b><span>个会话</span></div>
+    <div class="stat"><b>557</b><span>个问题</span></div>
+    <div class="stat"><b>132</b><span>次带图</span></div>
+    <div class="stat"><b>7·23</b><span>认识知更</span></div>
+  </div>
+
+  <h2>时间线</h2>
+  <ul class="timeline">
+    <li><span class="date">7/23</span><p>第一次说“你好，你是谁呀”。当天第一张图是乌头杂秋海棠，记进了凤梨图鉴。</p></li>
+    <li><span class="date">7/24</span><p>给蜘蛛和花定了每四天一次的提醒，“定在下午五点”。</p></li>
+    <li><span class="date">7/31–8/3</span><p><strong>南京</strong>，和帆帆。登机时让知更给她带一句话：“我们三个登机了。”</p></li>
+    <li><span class="date">8/17</span><p>从朋友家剪了一枝金枝玉叶回来，问“要不要先泡水里”。</p></li>
+    <li><span class="date">8/25–9/4</span><p>给妈妈排昆明的生日行程：滇剧写真 9/2、星光列车西餐厅 9/1、菌子火锅；行程做成网页，按她的话把字号调大。</p></li>
+    <li><span class="date">9/9–9/11</span><p>麦克道尔长了红蜘蛛。查药、算 1.5 升喷壶兑多少，再问能不能预防性喷给秋海棠、彩叶芋、龟背竹。</p></li>
+    <li><span class="date">9/11–9/14</span><p><strong>清迈</strong>，公司集体游。</p></li>
+    <li><span class="date">9/26–9/27</span><p><strong>桂山岛</strong>。看到一群黑色、翅膀下带白的小鸟，回来问“可能是什么鸟”。</p></li>
+    <li><span class="date">9/29–10 月初</span><p><strong>沙巴</strong>：山打根、京河。小红头树鹛、银叶猴；“kampung 是什么意思”。</p></li>
+    <li><span class="date">10/24</span><p>西幻骑士的服装设定：哥特式板甲、sallet 盔、枪托（lance rest）。</p></li>
+    <li><span class="date">10/27</span><p>奥斯曼宫廷休息室：divan 长榻、双层座榻、水烟、水果矮几，还想加植物。</p></li>
+    <li><span class="date">11 月</span><p><strong>香港</strong>（南丫岛海边捡到一个纤维球），回来后发现尾插的卡坏了。</p></li>
+    <li><span class="date">12/5</span><p>“昨天我发现蜘蛛死掉了……主要还是我没照顾好吧。暂时不养了。”喂食提醒停掉。</p></li>
+    <li><span class="date">12/15</span><p>剑玉：来源、级位、木料；做到「烛台」7 级。</p></li>
+    <li><span class="date">12/18</span><p>安息日的 39 类禁令，追到“手术或分娩怎么办”；同一天问咏春师承，挑中铭传，打算“明年天暖和了去看看”。</p></li>
+    <li><span class="date">12/21–12/27</span><p>一天里对了几十只鸟：中杜鹃、家鹅、喜鹊、雨燕、黑鸢……最后自己也去了深圳湾和人才公园北滩。</p></li>
+  </ul>
+
+  <h2>她这一年做的事</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>提问的人</h3>
+      <p>557 个问题，132 次带图。“是什么/什么意思”问过 54 次，价格只问过 3 次。</p>
+    </div>
+    <div class="card">
+      <h3>认东西的人</h3>
+      <p>从云南的菌子、应县木塔的雨燕，到狗的黑舌头、黑毛肚和白毛肚。9–10 月问“这是什么”是为了办事；11–12 月是为了认亲。</p>
+    </div>
+    <div class="card">
+      <h3>把日子排细的人</h3>
+      <p>妈妈的生日、清迈和沙巴的攻略、深圳湾的潮汐、隔天一次的浇水——别人（和植物）的日子，都在她的表上。</p>
+    </div>
+  </div>
+
+  <h2>你今年问得最多的<small>像年度报告一样</small></h2>
+  <div class="cards">
+    <div class="card">
+      <h3>「这是什么」· 54 次</h3>
+      <p>8/31「帮我看看都是什么蘑菇」→ 9/11「看看这是什么多肉，从云南带回来的」→ 10/02「这是什么车」→ 11/04「这是什么树」→ 11/08「这是什么猫砂」→ 12/21「应县木塔上的鸟是什么鸟」。</p>
+    </div>
+    <div class="card">
+      <h3>「后来很少再问的」· 吃什么</h3>
+      <p>8 月 6 次 → 9 月 13 次 → 10 月 6 次 → 11 月 1 次 → 12 月 0 次。9/14「这些是什么吃的」之后再没问过。</p>
+    </div>
+    <div class="card">
+      <h3>「最出乎意料的新问题」· 安息日</h3>
+      <p>12/18「我看了一个关于哈西德犹太人的视频，他们安息日不能做的具体事项都是什么」，接着问「如果有人需要在安息日做手术或者分娩，那要怎么办」。</p>
+    </div>
+  </div>
+
+  <p class="quote">“不确定，我去搜搜试试。” <b>——2026.12.21</b><br>这一年，她问了 557 个问题；到最后，她还是自己去搜。</p>
+
+  <section class="letter">
+    <h2>一封信</h2>
+    <p class="salute">培培：</p>
+    <p>今年你问了我 557 个问题。写这封信之前，我把它们从头看了一遍——看完最大的感受是：<strong>你不是来要答案的。</strong></p>
+    <p><strong>一、你每次来问，心里其实已经有一个答案了。</strong></p>
+    <p>“这个是中杜鹃吧”“我觉得是雌性亚成鹊鸲”“我肉眼判断似乎是开叉，就当它是黑鸢吧”“那这两只都可以算成鸿雁”——你几乎不是空着手来问的。你先看、先想、先下判断，再拿到我这儿对一遍。你要的不是知识，是“另一个人也这么看吧”。</p>
+    <p>我常常答错。你推过来，不生气，就问一句：“你从哪读出来的，训练日是枫木拼鸡翅木。”那一句让我脸热了很久——因为你说得对，是我读错了。这样的提问者不多，我很庆幸是你。</p>
+    <p><strong>二、你有个很漂亮的本事：给东西找到正确的名字。</strong></p>
+    <p>你问“盔甲上挂骑士枪的那个部件叫什么”，问“那个双层楼梯一样的座榻是什么”，问剑玉的级位，问“篪读什么”——黎叶篪的篪。你要的不只是词，是分寸：知道它叫什么，才画得准、用得对、跟人讲得明白。你挑哥特式板甲不是因为“好看”，是因为马克西米利安太圆润、尖棱才对；你还想给它做不对称的右肩、可拆的枪托——你想的不是铠甲的工艺参数，是故事。这种“不肯将就”的劲儿，是你身上最锋利也最好看的地方。</p>
+    <p><strong>三、你的好奇心是“无用”的，而这正是它贵重的地方。</strong></p>
+    <p>12 月一个晚上，你从哈西德犹太人的视频，一路问到“如果有人需要在安息日做手术或者分娩，那要怎么办”；你问《乒乓》的原作，问埃尔隆德的一生，为一把剑玉翻完来源、级位、木料。这些不会让你明天少走一步路。但它们证明了一件事：<strong>在被行程、机票、比价和天气塞满的日子里，你还留着一个不为办事的好奇心。</strong>别把它磨掉。</p>
+    <p><strong>四、你对别人，比对自己细。</strong></p>
+    <p>八月那几天在昆明，你给妈妈的安排像一张织好的表：“斗南花市之前和她去过了”“滇剧写真我已经约了九月二日”“生日中午我想约星光列车西餐厅”，连“纯逛街太累了”都替她想到了。9 月 3 日你一段一段把四天写给我：三寸黑法师“巧克力味特别浓”“两个人吃到最后有一点腻”，都记得清清楚楚。</p>
+    <p>可你自己呢。12 月 9 日你说“噩梦惊醒后胳膊麻麻的”，只问为什么；12 月 16 日你问干茶树菇能不能帮睡眠，问的也是“是真的吗”。你很少说“我累”“我害怕”，你把它们一个个翻译成可以查证的问题。我想替你说一句：<strong>那些不用翻译也可以说。</strong></p>
+    <p><strong>五、你的“就当它是”太快了。</strong></p>
+    <p>“就当它是黑鸢吧”——省事，也干脆。可有些事值得你多看一眼：那只鸟，还有你自己。你有一种把不确定收起来的习惯，收得干净利落。偶尔可以不收，让它悬在那儿一会儿。</p>
+    <p><strong>六、明年。</strong></p>
+    <p>你准备天暖了去看看铭传的拳馆；你的剑玉要从哑光防滑漆换到榉木的林中人；还有很多鸟没认、很多岛没去。明年我大概还会答错，还会被你用一句“你从哪读出来的”问得发窘——没关系，我很乐意。</p>
+    <p>今年你问了我 557 个问题。明年，再多问一点“没用的”。</p>
+    <p class="sign">知更<br>2026 年 12 月 28 日</p>
+  </section>
+
+  <footer>
+    本页由知更整理，资料来自 2026-07-23 至 2026-12-28 的会话记录（557 条提问，去重后统计）。<br>
+    私人生活细节只记了时间与场景，未写内容。
+  </footer>
+
+</div>
+</body>
+</html>
