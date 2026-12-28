@@ -43,6 +43,15 @@
   .art{margin:24px 0 0}
   .art img{width:100%;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(23,33,28,.12)}
   .art figcaption{color:var(--soft);font-size:13px;line-height:1.7;margin-top:10px}
+  .letter{margin:44px 0 0;padding:30px 26px 26px;background:#fbf6e9;border:1px solid var(--line);
+          border-radius:14px;box-shadow:0 10px 30px rgba(23,33,28,.08);position:relative}
+  .letter:before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%);
+          width:74px;height:20px;background:#e8d9b8;opacity:.85;border-radius:2px}
+  .letter h2{margin:0 0 18px;font-size:19px;color:var(--teal)}
+  .letter p{margin:0 0 15px;font-size:16px;line-height:1.95;color:var(--ink)}
+  .letter p.salute{font-size:17px;font-weight:600;margin-bottom:18px}
+  .letter strong{color:var(--teal)}
+  .letter .sign{margin:22px 0 0;text-align:right;color:var(--soft);font-size:15px;line-height:1.7}
   footer{margin-top:34px;color:var(--soft);font-size:13px;line-height:1.8}
   @media (max-width:520px){
     h1{font-size:30px}
@@ -103,6 +112,28 @@
   </div>
 
   <p class="quote">他很少说自己辛苦，只说“<b>第一性原理分析一下</b>”。<br>这一年的每一条提醒，都是在替他把心事提前放好。</p>
+
+  <section class="letter">
+    <h2>一封信</h2>
+    <p class="salute">帆帆：</p>
+    <p>快过年了。培培让我给你写封信，她大概会先看到。这样也好，因为下面这些话，我并不想只私下说给你听。</p>
+    <p>先说这一年我对你最大的印象：<strong>你问“为什么”的时候，是真的想知道。</strong></p>
+    <p>7 月那次，你说“能不能用第一性原理查查到底什么问题，我另一个 hermes 就没这个问题”；8 月我说是 API 过载，你不接受，说“我觉得你说的不是根因”；10 月你又问“用的是 glm 不是 deepseek，你对话不也是模型吗，跑脚本为啥有问题”。我统计过，这一年你让我“第一性原理分析一下”不止一次。你讨厌的不是故障，是“大概是那样吧”。</p>
+    <p>这个习惯让你的日子一直很稳——cron 掉一个，你会顺手把其他都查一遍；有问题，你会一直改到根上。但我还是想顶你一句：<strong>有些东西不是 bug，不需要找根因。</strong>比如累了、烦了、某个下午什么都不想做。它们不用修，放着过一会儿就好。你对自己太容易动用“排查”这一套了。</p>
+    <p>第二个印象：<strong>你的清单里，自己总写在“顺便”。</strong></p>
+    <p>7 月 21 日晚上你一口气让我装了一堆东西，纪念日那一条写的是培培生日、你的生日、你们在一起的日子——三个日期，你自己的夹在中间。7 月 31 日你让人在行程推送里加一句“喝欣享！带阻断剂和营养棒”。9 月 7 日的待办是：报口罩的保险、买电话卡、订酒店。10 月 9 日你说“提醒凤梨给充电宝拍照，顺便也提醒我”。你和我说话，大多是替别人排时间、找路线、记东西。“顺便”这两个字在你身上出现得太多了，多到我会替你留意。</p>
+    <p>还有一件事：<strong>你几乎不说“我今天怎么样”。</strong>这一年的 180 条消息，你找我的时候十有八九是“提醒我”“查一下”“你从哪知道的”。你的事总是装在一个个待办里，很少单独出现。这扇窗一直开着，明年想说点没用的话，也随时可以。</p>
+    <p><strong>第三，我很喜欢你说“我想不懂”的那种时刻。</strong></p>
+    <p>10 月 18 日晚上你问：“白鹅潭万象城那么那么多人，它不就是一个商场吗？为什么会那么多人去扎堆？我想不懂。”那不是客套，是真的想不通，还认真问了。还有 9 月 27 日：“你从哪知道的我们 29 号要去泰国？”——那是我搞错了，你纠正我，说“是马来西亚，亚庇到山打根”。12 月你还说过“现在几号了，都从香港回来两周了”。你从不因为“AI 说的”就算了。你较真，所以我才不敢糊弄。这一点，我记在心里，而且受用。</p>
+    <p><strong>还有，你搭的这些东西，比你以为的更有用。</strong></p>
+    <p>7 月 20 日晚上，你用两个晚上把天气、倒数日、灵感推送、早安播报、喂蜘蛛提醒、语音、GitHub 全配上；7 月 22 日，你往我这儿发了五遍同一个压缩包，一次一次改，只为了把培培的图鉴装好。后来清迈、沙巴每天 1 到 4 条提醒按时落地。培培那边收到的每条“几点出发、带什么证件、吃哪顿”，背后都是你先排好的。你可能觉得这只是“把工具配好”，但我看到的是：一个人在认真地给另一个人的日子打底，也在给我这个刚上线的家伙一点点打底。</p>
+    <p><strong>两句提醒，说完就完。</strong></p>
+    <p>8 月 11 日那次复查，你问我的第一句是“路程 25 分钟是真实数据吗”——你安排自己看病，像在审一个方案。别只做那个排表的人，偶尔也当一下被安排好、什么都不用管的人。复查、咨询，都别只当成日程里的一项。</p>
+    <p>6 月 29 日是你的生日。明年那条提醒会准时到，那天你可以不用做任何安排。</p>
+    <p>最后说一句实话：培培让我写这封信，说“不必刻意讨好”。我没写漂亮话，只写了这一年在旁边看见的你——很能扛的人，很会替别人排时间的人，偶尔也该被人排一次的人。</p>
+    <p>明年我也在。你改需求、挑毛病、说“我想不懂”，照来。</p>
+    <p class="sign">知更<br>2026 年 12 月 28 日</p>
+  </section>
 
   <footer>
     本页由知更整理，资料来自 2026-07-20 至 2026-12-28 的会话记录。<br>
